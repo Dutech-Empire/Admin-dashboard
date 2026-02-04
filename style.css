@@ -1,0 +1,68 @@
+/* MAIN CONTAINER */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 30px;
+  grid-row: 1 / -1;
+  padding: 20px;
+  background: #e0f2fe;
+}
+
+/* NAV */
+.nav ul {
+  display: grid;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+/* HEADER */
+.header {
+  grid-column: 2 / 3;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  background: #bbf7d0;
+}
+
+/* HEADER BUTTONS */
+.buttons {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 10px;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  grid-column: 2 / 3;
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  background: #f9fafb;
+}
+
+/* PROJECTS GRID */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+/* CARDS */
+.card {
+  height: 200px;
+  background: #e5e7eb;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+}
